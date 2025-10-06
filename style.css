@@ -1,0 +1,60 @@
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+    background-color: white;
+    color: black;
+    transition: background 0.5s, color 0.5s;
+}
+
+/* Dark mode */
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+/* Buttons */
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: gold;
+    color: black;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+/* Sections */
+section {
+    margin: 40px auto;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f4f4f4;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Dark mode section override */
+.dark-mode section {
+    background: #1f1f1f;
+}
+
+/* Form styling */
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#form-message {
+    margin-top: 10px;
+    font-weight: bold;
+}
